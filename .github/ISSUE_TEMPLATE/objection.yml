@@ -1,0 +1,24 @@
+name: 反例・異議
+description: 変更案はまだないが、現在の文への反例や異議を示す
+title: "[反例] "
+labels: ["objection"]
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: 対象の文
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: 反例または失敗する状況
+    validations:
+      required: true
+  - type: textarea
+    id: implication
+    attributes:
+      label: その反例から何が言えるか
+      description: 事実と解釈を分けて書いてください。
+    validations:
+      required: true

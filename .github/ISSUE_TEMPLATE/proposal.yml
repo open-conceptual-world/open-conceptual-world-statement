@@ -1,0 +1,36 @@
+name: 変更提案
+description: ステートメント本文への具体的な変更を提案する
+title: "[提案] "
+labels: ["proposal"]
+body:
+  - type: textarea
+    id: target
+    attributes:
+      label: 変えたい箇所と変更後の文
+    validations:
+      required: true
+  - type: textarea
+    id: counterexample
+    attributes:
+      label: 現在の文が失敗する具体例または反例
+    validations:
+      required: true
+  - type: textarea
+    id: loss
+    attributes:
+      label: 変更によって失われるもの
+    validations:
+      required: true
+  - type: textarea
+    id: length
+    attributes:
+      label: 長さへの影響
+      description: 増える場合は、代わりに削れる文があれば書いてください。
+    validations:
+      required: true
+  - type: textarea
+    id: failure-condition
+    attributes:
+      label: 新しい文が効かなくなる条件
+    validations:
+      required: true
